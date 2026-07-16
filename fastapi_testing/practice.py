@@ -18,12 +18,11 @@ def create_user(user: User):
 
 @app.put("/users/{id}")
 def update_full_user(id: int, user: User):
-    # poori user object replace ho jayegi
     return {"message": "User fully updated"}
 
 @app.patch("/users/{id}")
 def update_partial(id: int, email: str):
-    # sirf email update hoga, baaki fields same rahenge
+    # only email will updated , remaining field will be same
     return {"message": "Email updated"}
 
 @app.delete("/users/{id}")
